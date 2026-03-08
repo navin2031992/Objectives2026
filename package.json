@@ -1,0 +1,32 @@
+{
+  "name": "dev-assistant",
+  "version": "1.0.0",
+  "description": "Internal Dev Assistant CLI — AI-powered test generation, code generation, and QA Boost for Gherkin user stories via OpenAI-compatible proxy",
+  "bin": {
+    "dev-assistant": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {
+    "openai": "^4.47.1",
+    "commander": "^12.1.0",
+    "https-proxy-agent": "^7.0.4",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "glob": "^11.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
